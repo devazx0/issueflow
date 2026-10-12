@@ -25,5 +25,7 @@ def test_redirect_to_login():
 
 if __name__ == "__main__":
     import os
+import utils.transport
+import utils.session
     os.makedirs("/home/jules/verification/video", exist_ok=True)
     test_redirect_to_login()
